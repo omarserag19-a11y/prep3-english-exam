@@ -1,0 +1,1793 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>اختبار اللغة الإنجليزية - الصف الثالث الإعدادي | Ms. Eman Nossier</title>
+  <meta name="description" content="اختبار إلكتروني موقّت للصف الثالث الإعدادي - اللغة الإنجليزية - الترم الأول 2026/2027 - إعداد Ms. Eman Nossier" />
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --border: #cbd5e1;
+      --border-soft: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-dark: #1e3a8a;
+      --primary-soft: #eff6ff;
+      --success: #047857;
+      --success-soft: #ecfdf5;
+      --success-border: #a7f3d0;
+      --warning: #b45309;
+      --warning-soft: #fffbeb;
+      --warning-border: #fde68a;
+      --danger: #be123c;
+      --danger-soft: #fff1f2;
+      --danger-border: #fecdd3;
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
+      --radius: 14px;
+      --shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, 'Noto Sans Arabic', Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .ltr { direction: ltr; text-align: left; }
+    .tabular { font-variant-numeric: tabular-nums; }
+    .hidden { display: none !important; }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 14px 12px 48px;
+    }
+    @media (min-width: 640px) {
+      .container { padding: 22px 20px 60px; }
+    }
+
+    /* Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    @media (min-width: 640px) {
+      .card { padding: 24px; }
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%);
+      color: #fff;
+      border: none;
+      padding: 24px 20px;
+    }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .hero h1 {
+      font-size: 21px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      line-height: 1.35;
+    }
+    @media (min-width: 640px) { .hero h1 { font-size: 25px; } }
+    .hero p { font-size: 13.5px; color: rgba(255, 255, 255, 0.9); }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 18px;
+    }
+    @media (min-width: 560px) {
+      .stats-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .stat-box {
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 10px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+    .stat-val { font-size: 19px; font-weight: 800; }
+    .stat-lbl { font-size: 11.5px; color: rgba(255, 255, 255, 0.85); }
+
+    /* Form Controls */
+    .field { margin-bottom: 14px; }
+    .field label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: var(--text);
+    }
+    .field label .req { color: var(--danger); margin-right: 3px; }
+    .field label .opt { color: var(--subtle); font-weight: 500; font-size: 12px; }
+
+    .input, .textarea {
+      width: 100%;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--text);
+      padding: 10px 12px;
+      font-size: 14.5px;
+      font-family: inherit;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .input:focus, .textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.14);
+    }
+    .textarea { resize: vertical; line-height: 1.65; }
+    .input-error {
+      border-color: var(--danger) !important;
+      box-shadow: 0 0 0 3px rgba(190, 18, 60, 0.12) !important;
+    }
+    .field-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 560px) {
+      .field-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: none;
+      border-radius: 10px;
+      padding: 11px 18px;
+      font-size: 14px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background-color 0.15s, transform 0.1s, opacity 0.15s;
+      text-decoration: none;
+    }
+    .btn:active { transform: scale(0.985); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-block { width: 100%; }
+    .btn-lg { padding: 13px 22px; font-size: 15.5px; }
+    .btn-sm { padding: 7px 12px; font-size: 12.5px; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-whatsapp { background: var(--whatsapp); color: #fff; }
+    .btn-whatsapp:hover { background: var(--whatsapp-dark); }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+    }
+    .btn-secondary:hover { background: var(--surface-soft); }
+    .btn-danger {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border: 1px solid var(--danger-border);
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .badge-primary { background: var(--primary-soft); color: var(--primary); border: 1px solid #bfdbfe; }
+    .badge-success { background: var(--success-soft); color: var(--success); border: 1px solid var(--success-border); }
+    .badge-warning { background: var(--warning-soft); color: var(--warning); border: 1px solid var(--warning-border); }
+    .badge-danger { background: var(--danger-soft); color: var(--danger); border: 1px solid var(--danger-border); }
+
+    /* Alerts */
+    .alert {
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13px;
+      line-height: 1.6;
+      border: 1px solid;
+      margin-bottom: 14px;
+    }
+    .alert-info { background: var(--primary-soft); border-color: #bfdbfe; color: #1e3a8a; }
+    .alert-warning { background: var(--warning-soft); border-color: var(--warning-border); color: #78350f; }
+    .alert-success { background: var(--success-soft); border-color: var(--success-border); color: #064e3b; }
+    .alert-danger { background: var(--danger-soft); border-color: var(--danger-border); color: #881337; }
+
+    /* Sticky Exam Header */
+    .sticky-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+      padding: 10px 12px;
+      margin: -14px -12px 16px;
+    }
+    @media (min-width: 640px) {
+      .sticky-bar { margin: -22px -20px 18px; padding: 12px 20px; border-radius: 0 0 14px 14px; }
+    }
+    .sticky-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .sticky-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .student-tag {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+    .student-tag .name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      max-width: 170px;
+    }
+    .timer-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .timer-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 9px;
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border);
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--text);
+    }
+    .timer-box.warn {
+      background: var(--warning-soft);
+      border-color: var(--warning-border);
+      color: var(--warning);
+    }
+    .timer-box.urgent {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+      color: var(--danger);
+      animation: pulse 1s ease-in-out infinite;
+    }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.62; } }
+
+    .bars-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 9px;
+    }
+    .bar-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .bar-track {
+      flex: 1;
+      height: 6px;
+      background: var(--border-soft);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .nav-strip {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      margin-top: 9px;
+      padding-bottom: 2px;
+      scrollbar-width: thin;
+    }
+    .nav-pill {
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .nav-pill:hover { border-color: var(--primary); color: var(--primary); }
+    .nav-pill.done { background: var(--success-soft); border-color: var(--success-border); color: var(--success); }
+
+    /* Section Header */
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .sec-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .sec-num { color: var(--primary); }
+    .part-title {
+      font-size: 12.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+      margin: 14px 0 8px;
+    }
+
+    /* Questions */
+    .q-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 13px 14px;
+      margin-bottom: 11px;
+    }
+    .q-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .q-text {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .q-num { color: var(--primary); font-weight: 800; margin-right: 4px; }
+
+    .flag-btn {
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--subtle);
+      border-radius: 7px;
+      padding: 3px 8px;
+      font-size: 11.5px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .flag-btn.flagged {
+      background: var(--warning-soft);
+      border-color: var(--warning-border);
+      color: var(--warning);
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    @media (min-width: 560px) {
+      .options-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .opt-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      border-radius: 10px;
+      padding: 9px 11px;
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text);
+      transition: border-color 0.12s, background-color 0.12s;
+    }
+    .opt-btn:hover { border-color: var(--primary); }
+    .opt-btn.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+    .opt-letter {
+      width: 25px;
+      height: 25px;
+      flex-shrink: 0;
+      border-radius: 999px;
+      background: var(--bg);
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+    .opt-btn.selected .opt-letter {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* Reading Passage */
+    .passage-box {
+      background: #fffdf7;
+      border: 1px solid #e7dec6;
+      border-radius: 12px;
+      padding: 15px 16px;
+      margin-bottom: 14px;
+    }
+    .passage-box p {
+      font-size: 14.5px;
+      line-height: 1.8;
+      color: #1e293b;
+      margin-bottom: 10px;
+    }
+    .passage-box p:last-child { margin-bottom: 0; }
+
+    /* Rewrite / Complete */
+    .hint-pill {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      border: 1px solid #bfdbfe;
+      border-radius: 6px;
+      padding: 1px 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-left: 5px;
+    }
+    .bracket-pill {
+      display: inline-block;
+      background: var(--warning-soft);
+      color: var(--warning);
+      border: 1px solid var(--warning-border);
+      border-radius: 6px;
+      padding: 1px 7px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .complete-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      font-size: 14.5px;
+      font-weight: 600;
+      flex: 1;
+    }
+    .inline-input {
+      width: 150px;
+      max-width: 100%;
+      padding: 6px 10px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    /* Dialogue */
+    .dialogue-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .dlg-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--border-soft);
+    }
+    .dlg-row:last-child { border-bottom: none; }
+    @media (min-width: 560px) {
+      .dlg-row { flex-direction: row; align-items: center; gap: 10px; }
+    }
+    .speaker {
+      width: 86px;
+      flex-shrink: 0;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 7px;
+    }
+    .spk-sales { background: var(--primary-soft); color: var(--primary); border: 1px solid #bfdbfe; }
+    .spk-ahmed { background: var(--success-soft); color: var(--success); border: 1px solid var(--success-border); }
+    .dlg-fill {
+      flex: 1;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+    }
+
+    /* Writing */
+    .topic-box {
+      text-align: center;
+      margin: 6px 0 12px;
+    }
+    .topic-pill {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 6px 20px;
+      font-size: 17px;
+      font-weight: 800;
+    }
+    .wc-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 7px;
+      font-size: 12.5px;
+    }
+
+    /* Results & Receipt */
+    .score-summary {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 10px;
+      margin: 16px 0;
+    }
+    @media (min-width: 560px) {
+      .score-summary { grid-template-columns: repeat(3, 1fr); }
+    }
+    .score-tile {
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      background: var(--surface-soft);
+      padding: 14px;
+      text-align: center;
+    }
+    .score-tile .big { font-size: 24px; font-weight: 800; color: var(--primary); }
+    .score-tile .lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    .review-card {
+      border-radius: 11px;
+      border: 1px solid var(--border-soft);
+      padding: 13px;
+      margin-bottom: 10px;
+    }
+    .review-ok { background: var(--success-soft); border-color: var(--success-border); }
+    .review-bad { background: var(--danger-soft); border-color: var(--danger-border); }
+    .review-warn { background: var(--warning-soft); border-color: var(--warning-border); }
+    .ans-box {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 13px;
+      margin-top: 6px;
+      white-space: pre-wrap;
+    }
+
+    /* Modal & Toast */
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(15, 23, 42, 0.58);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-card {
+      width: 100%;
+      max-width: 440px;
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
+    }
+    .modal-card h3 { font-size: 17px; font-weight: 800; margin-bottom: 10px; }
+    .modal-card p { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 70;
+      background: #0f172a;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      max-width: 92vw;
+      text-align: center;
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--subtle);
+      margin-top: 18px;
+    }
+
+    .sec-list-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border-soft);
+      font-size: 13.5px;
+    }
+    .sec-list-item:last-child { border-bottom: none; }
+
+    .actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .report-pre {
+      background: var(--surface-soft);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 12.5px;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 260px;
+      overflow-y: auto;
+      margin-top: 10px;
+      color: var(--text);
+    }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff; }
+      .card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div id="app" class="container"></div>
+
+  <div id="modal" class="modal-bg hidden">
+    <div class="modal-card">
+      <h3 id="modal-title"></h3>
+      <div id="modal-body"></div>
+      <div id="modal-actions" class="modal-actions"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    // =========================================================================
+    // ⚙️ إعدادات المعلم (Teacher Configuration)
+    // عدّل هذه القيم فقط قبل نشر الملف للطلاب
+    // =========================================================================
+    const TEACHER_CONFIG = {
+      teacherName: 'Ms. Eman Nossier',
+      teacherPhoneDisplay: '01151635123',
+      whatsappNumber: '201151635123', // رقم الواتساب بكود الدولة بدون +
+      googleSheetUrl: '',             // الصق هنا رابط Google Apps Script Web App (/exec) لتجميع النتائج تلقائياً
+      examGrade: 'Prep 3',
+      examSubject: 'English - First Term 2026/2027',
+      examTitle: 'General Exam',
+      examDurationMinutes: 120,       // الوقت الرسمي: ساعتان (120 دقيقة)
+      allowPause: false,              // false = اختبار رسمي بدون إيقاف مؤقت
+      allowRetake: false,             // false = منع إعادة الاختبار على نفس الجهاز بعد التسليم
+      showModelAnswersAfterSubmit: false, // غيّرها إلى true لو أردت إظهار الإجابات النموذجية للطلاب بعد التسليم
+      trackTabSwitches: true          // تسجيل عدد مرات خروج الطالب من صفحة الاختبار
+    };
+
+    // لإعادة الاختبار بغرض التجربة على جهازك: افتح الرابط ومعه ?reset=teacher
+    const STORAGE_KEY = 'prep3_eman_exam_share_v1';
+    if (window.location.search.includes('reset=teacher')) {
+      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+    }
+
+    // =========================================================================
+    // بيانات الامتحان (مطابقة للملف المرفق - 45 درجة)
+    // =========================================================================
+    const SECTIONS = [
+      {
+        id: 'sec1', number: 1, marks: 10, type: 'mcq_list',
+        title: 'Choose the correct answer from a, b, c, or d:',
+        titleAr: 'الاختيار من متعدد',
+        questions: [
+          { id: 's1_q1', num: 1, marks: 1, prompt: 'Soha had the strength to win the gold medal. The antonym of “strength” is ................', options: ['energy', 'confidence', 'weakness', 'activity'], answer: 2, explanation: 'مضاد strength (القوة) هو weakness (الضعف).' },
+          { id: 's1_q2', num: 2, marks: 1, prompt: 'My friend Nour is interested in discovering new things. This means that Nour is ................', options: ['frustrated', 'curious', 'strong', 'honest'], answer: 1, explanation: 'curious تعني فضولي ومهتم باكتشاف الجديد.' },
+          { id: 's1_q3', num: 3, marks: 1, prompt: 'The artist painted a beautiful ................ of the queen.', options: ['forest', 'journey', 'machine', 'portrait'], answer: 3, explanation: 'portrait تعني لوحة شخصية.' },
+          { id: 's1_q4', num: 4, marks: 1, prompt: 'A ................ is a link between people, things or ideas.', options: ['distraction', 'connection', 'conflict', 'kind'], answer: 1, explanation: 'connection تعني رابط أو صلة.' },
+          { id: 's1_q5', num: 5, marks: 1, prompt: 'Climbing the mountain was a big ................, but the team succeeded together.', options: ['game', 'holiday', 'challenge', 'mistake'], answer: 2, explanation: 'challenge تعني تحدٍ كبير.' },
+          { id: 's1_q6', num: 6, marks: 1, prompt: '................ means that something stops you from paying attention.', options: ['Distraction', 'Awkward', 'Gesture', 'Concentration'], answer: 0, explanation: 'Distraction تعني التشتيت.' },
+          { id: 's1_q7', num: 7, marks: 1, prompt: '................ means to keep things equal or in the right amount.', options: ['Imagine', 'limit', 'balance', 'make'], answer: 2, explanation: 'balance تعني التوازن.' },
+          { id: 's1_q8', num: 8, marks: 1, prompt: 'The antonym of “stressed” is ................', options: ['relaxed', 'worried', 'shocked', 'angry'], answer: 0, explanation: 'مضاد stressed (متوتر) هو relaxed (مسترخٍ).' },
+          { id: 's1_q9', num: 9, marks: 1, prompt: 'The word “ ................ ” means the point where something stops or cannot go further.', options: ['advanced', 'limit', 'tasks', 'feelings'], answer: 1, explanation: 'limit تعني الحد الأقصى / نقطة التوقف.' },
+          { id: 's1_q10', num: 10, marks: 1, prompt: 'A ................ is a simple model of a design.', options: ['sprint', 'schedule', 'process', 'prototype'], answer: 3, explanation: 'prototype تعني نموذج مبدئي لتصميم.' }
+        ]
+      },
+      {
+        id: 'sec2', number: 2, marks: 6, type: 'reading',
+        title: 'Read the following text, then answer the questions:',
+        titleAr: 'قطعة الفهم',
+        passage: [
+          'The Grand Egyptian Museum is one of the newest and most exciting places to visit. It is located near the famous Pyramids in Giza. Building the museum took almost twenty years to complete. It was built in a special spot so visitors can enjoy both ancient and modern Egypt in one place. Inside the museum, there are many interesting things to see. Visitors can look at statues, golden jewelry and ancient tools.',
+          'One of the most special things is the real mummies on display. The museum also has the Solar Boat that belonged to King Khufu. At the entrance, visitors will find an information desk to ask questions or get help. The museum uses modern technology like smart screens and amazing shows. These tools help people learn about Egypt in a fun and interesting way.'
+        ],
+        partATitle: 'A- Choose the correct answer from a, b, c, or d:',
+        partBTitle: 'B- Answer the following questions:',
+        questions: [
+          { id: 's2_q1', num: 1, part: 'A', kind: 'mcq', marks: 1, prompt: 'The main idea of the passage is about ................', options: ['visitors', 'the Pyramids', 'the Grand Museum', 'the Sphinx'], answer: 2, explanation: 'النص يتحدث عن المتحف المصري الكبير.' },
+          { id: 's2_q2', num: 2, part: 'A', kind: 'mcq', marks: 1, prompt: 'Building the museum took almost ................ years.', options: ['50', '40', '30', '20'], answer: 3, explanation: 'almost twenty years.' },
+          { id: 's2_q3', num: 3, part: 'B', kind: 'open', marks: 1, prompt: 'Why does the museum use modern technology like smart screens?', modelAnswer: 'To help people learn about Egypt in a fun and interesting way.', keywords: ['learn', 'egypt', 'fun', 'interesting', 'help'], explanation: 'وردت في آخر جملة بالنص.' },
+          { id: 's2_q4', num: 4, part: 'B', kind: 'open', marks: 1, prompt: 'Who does the Solar Boat belong to?', modelAnswer: 'King Khufu.', keywords: ['khufu'], singleKwFull: true, explanation: 'belonged to King Khufu.' },
+          { id: 's2_q5', num: 5, part: 'B', kind: 'open', marks: 1, prompt: 'Do you want to visit the Grand Museum? why or why not?', modelAnswer: 'Yes, I want to visit it because it has statues, golden jewelry, real mummies, and modern technology.', keywords: ['yes', 'no', 'because', 'visit', 'museum', 'mummies', 'statues', 'jewelry', 'technology', 'fun', 'amazing', 'interesting'], isOpinion: true, explanation: 'سؤال رأي شخصي معلّل.' },
+          { id: 's2_q6', num: 6, part: 'B', kind: 'open', marks: 1, prompt: 'Where is the Grand Egyptian Museum located?', modelAnswer: 'It is located near the famous Pyramids in Giza.', keywords: ['pyramids', 'giza', 'near'], explanation: 'near the famous Pyramids in Giza.' }
+        ]
+      },
+      {
+        id: 'sec3', number: 3, marks: 8, type: 'story',
+        title: 'Story (The School Garden Project):',
+        titleAr: 'القصة',
+        partATitle: 'A) Choose the correct answer from a, b, c, or d:',
+        partBTitle: 'B) Answer the following questions:',
+        questions: [
+          { id: 's3_q1', num: 1, part: 'A', kind: 'mcq', marks: 1, prompt: 'Zeina showed courage by speaking at the student ................ meeting.', options: ['council', 'teachers', 'parents', 'relatives'], answer: 0, explanation: 'student council meeting.' },
+          { id: 's3_q2', num: 2, part: 'A', kind: 'mcq', marks: 1, prompt: 'The team could build a better watering ................ .', options: ['fence', 'garden', 'system', 'tools'], answer: 2, explanation: 'a better watering system.' },
+          { id: 's3_q3', num: 3, part: 'A', kind: 'mcq', marks: 1, prompt: 'Zeina felt ................ when students laughed at her.', options: ['happy', 'tired', 'hurt', 'ignored'], answer: 2, explanation: 'شعرت بالأذى/الحزن (hurt).' },
+          { id: 's3_q4', num: 4, part: 'A', kind: 'mcq', marks: 1, prompt: 'The students were no longer just classmates, they were ................', options: ['teachers', 'a team', 'a game', 'tourists'], answer: 1, explanation: 'They were a team with a shared purpose.' },
+          { id: 's3_q5', num: 5, part: 'B', kind: 'open', marks: 1, prompt: 'Why did Zeina feel sad when she saw the playground?', modelAnswer: 'Because it was empty, gray, concrete, and full of trash, and no one seemed to care.', keywords: ['empty', 'gray', 'grey', 'trash', 'dirty', 'concrete', 'depressing', 'care'], explanation: 'الفناء كان فارغاً ورمادياً ومليئاً بالقمامة.' },
+          { id: 's3_q6', num: 6, part: 'B', kind: 'open', marks: 1, prompt: 'How do you think the students helped the environment?', modelAnswer: 'They used eco-friendly methods (no harmful chemicals, only natural fertilizers), planted vegetables/flowers, and reduced trash.', keywords: ['eco', 'natural', 'fertilizer', 'chemical', 'trash', 'plant', 'soil', 'garden', 'clean'], isOpinion: true, explanation: 'استخدموا أسمدة طبيعية صديقة للبيئة وقللوا القمامة.' },
+          { id: 's3_q7', num: 7, part: 'B', kind: 'open', marks: 1, prompt: 'Why wasn’t Zeina sure anyone would listen to her?', modelAnswer: 'Because she was a new student and thought others might not take her seriously.', keywords: ['new', 'student', 'listen', 'seriously', 'know'], explanation: 'لأنها كانت طالبة جديدة بالمدرسة.' },
+          { id: 's3_q8', num: 8, part: 'B', kind: 'open', marks: 1, prompt: 'Why do you think Zeina didn’t blame anyone when the plants didn’t grow well?', modelAnswer: 'Because a good leader is responsible for both successes and mistakes, and she worked with the team to find solutions.', keywords: ['leader', 'responsible', 'mistake', 'solution', 'team', 'work', 'together', 'success'], isOpinion: true, explanation: 'القائد الحقيقي يتحمل المسؤولية ويبحث عن الحلول.' }
+        ]
+      },
+      {
+        id: 'sec4', number: 4, marks: 6, type: 'rewrite',
+        title: 'Rewrite the following sentences using the word(s) in brackets:',
+        titleAr: 'إعادة الكتابة (Rewrite)',
+        questions: [
+          { id: 's4_q1', num: 1, marks: 1, prompt: 'They will build a new hospital in our town next year.', hint: 'A new hospital ......', modelAnswer: 'A new hospital will be built in our town next year.', accepted: ['a new hospital will be built in our town next year', 'a new hospital will be built next year in our town'], explanation: 'مبني للمجهول في المستقبل: will be + P.P.' },
+          { id: 's4_q2', num: 2, marks: 1, prompt: 'Mazen has lived in Qena since 2016.', hint: 'for', modelAnswer: 'Mazen has lived in Qena for 10 years.', accepted: ['mazen has lived in qena for 10 years', 'mazen has lived in qena for ten years', 'mazen has lived in qena for 9 years', 'mazen has lived in qena for nine years'], explanation: '2026 - 2016 = 10 years.' },
+          { id: 's4_q3', num: 3, marks: 1, prompt: 'Don’t waste your time.', hint: 'Never', modelAnswer: 'Never waste your time.', accepted: ['never waste your time'], explanation: 'Never + الفعل في المصدر.' },
+          { id: 's4_q4', num: 4, marks: 1, prompt: 'He didn’t catch the train because he was late.', hint: 'If .....', modelAnswer: "If he hadn't been late, he would have caught the train.", accepted: ['if he hadnt been late he would have caught the train', 'if he had not been late he would have caught the train', 'if he had been early he would have caught the train', 'if he hadnt been late hed have caught the train'], explanation: 'الحالة الشرطية الثالثة.' },
+          { id: 's4_q5', num: 5, marks: 1, prompt: 'Ahmed said, “I’m doing my English homework now.”', hint: 'then', modelAnswer: 'Ahmed said that he was doing his English homework then.', accepted: ['ahmed said that he was doing his english homework then', 'ahmed said he was doing his english homework then'], explanation: 'تحويل الكلام المباشر إلى غير مباشر.' },
+          { id: 's4_q6', num: 6, marks: 1, prompt: 'We will invite a lot of guests to tomorrow’s party.', hint: 'invited', modelAnswer: "A lot of guests will be invited to tomorrow's party.", accepted: ['a lot of guests will be invited to tomorrows party', 'a lot of guests will be invited to the party tomorrow'], explanation: 'مبني للمجهول في المستقبل: will be invited.' }
+        ]
+      },
+      {
+        id: 'sec5', number: 5, marks: 6, type: 'complete',
+        title: 'Complete the sentences with the correct form of the word(s) in brackets:',
+        titleAr: 'أكمل بالشكل الصحيح',
+        questions: [
+          { id: 's5_q1', num: 1, marks: 1, before: 'Never', after: "smoking. It's harmful.", bracket: 'tries', modelAnswer: 'try', accepted: ['try'], explanation: 'بعد Never نضع المصدر.' },
+          { id: 's5_q2', num: 2, marks: 1, before: 'Mother said she was travelling', after: '.', bracket: 'now', modelAnswer: 'then', accepted: ['then', 'at that moment', 'at that time'], explanation: 'now تتحول إلى then في الكلام غير المباشر.' },
+          { id: 's5_q3', num: 3, marks: 1, before: 'I hope my car', after: 'tomorrow.', bracket: 'repair', modelAnswer: 'will be repaired', accepted: ['will be repaired', "'ll be repaired", 'is repaired'], explanation: 'مبني للمجهول في المستقبل.' },
+          { id: 's5_q4', num: 4, marks: 1, before: 'On one hand, technology helps us. On the', after: 'hand, it causes distraction.', bracket: 'one', modelAnswer: 'other', accepted: ['other'], explanation: 'On the other hand.' },
+          { id: 's5_q5', num: 5, marks: 1, before: 'If Salma', after: 'harder last year, she would have passed the exam.', bracket: 'study', modelAnswer: 'had studied', accepted: ['had studied', "'d studied"], explanation: 'الحالة الشرطية الثالثة: had + P.P.' },
+          { id: 's5_q6', num: 6, marks: 1, before: 'The new library will be', after: 'next month.', bracket: 'build', modelAnswer: 'built', accepted: ['built'], explanation: 'التصريف الثالث بعد will be هو built.' }
+        ]
+      },
+      {
+        id: 'sec6', number: 6, marks: 4, type: 'dialogue',
+        title: 'Complete the following dialogue:',
+        titleAr: 'المحادثة (Dialogue)',
+        context: 'Ahmed is buying a new jacket at a clothes shop.',
+        lines: [
+          { speaker: 'Salesman', text: 'Can I help you, sir?' },
+          { speaker: 'Ahmed', text: 'I want to buy a formal jacket, please.' },
+          { speaker: 'Salesman', text: 'What size do you want?' },
+          { speaker: 'Ahmed', blankId: 's6_q1', num: 1, marks: 1, placeholder: 'e.g. Medium / Large, please.', modelAnswer: 'Medium, please.', keywords: ['small', 'medium', 'large', 'xl', 'size', 'big', 'extra'], singleKwFull: true, explanation: 'تحديد المقاس.' },
+          { speaker: 'Salesman', blankId: 's6_q2', num: 2, marks: 1, placeholder: 'Ask about the colour...', modelAnswer: 'What colour do you prefer?', keywords: ['colour', 'color'], singleKwFull: true, explanation: 'السؤال عن اللون المفضل.' },
+          { speaker: 'Ahmed', prefix: 'I prefer black.', blankId: 's6_q3', num: 3, marks: 1, placeholder: 'Ask to try it on...', modelAnswer: 'Where can I try it on?', keywords: ['try it on', 'try on', 'try this on', 'try it', 'changing room', 'fitting room'], singleKwFull: true, explanation: 'السؤال عن غرفة القياس.' },
+          { speaker: 'Salesman', text: 'You can try it on in the changing room over there.' },
+          { speaker: 'Ahmed', text: 'It fits me well. How much is it?' },
+          { speaker: 'Salesman', blankId: 's6_q4', num: 4, marks: 1, placeholder: 'State the price...', modelAnswer: "It's 800 pounds.", keywords: ['pound', 'egp', 'l.e', 'le', 'dollar'], explanation: 'ذكر السعر.' },
+          { speaker: 'Ahmed', text: 'Can I pay by credit card?' },
+          { speaker: 'Salesman', text: 'Yes, of course.' }
+        ]
+      },
+      {
+        id: 'sec7', number: 7, marks: 5, type: 'writing',
+        title: 'Write a text of ONE HUNDRED AND TEN (110) words on:',
+        titleAr: 'التعبير (Writing)',
+        topic: '“Technology”',
+        targetWords: 110,
+        idKey: 's7_q1',
+        modelAnswer: 'Technology has become an important part of our daily life. Today, we use smartphones, computers, and the internet for almost everything. On one hand, technology has many advantages. It makes communication faster and easier because we can talk to friends and family anywhere in the world. It also helps students learn new skills, watch educational lessons, and search for information quickly. In hospitals, modern machines save many lives every day. On the other hand, technology can cause some problems if we use it badly. Too much screen time causes distraction, tired eyes, and less sleep. Therefore, we should keep a balance and use technology wisely to enjoy its benefits and stay healthy.',
+        explanation: 'تُقيّم الفقرة حسب الفكرة، استيفاء 110 كلمة، القواعد، الإملاء، وعلامات الترقيم.'
+      }
+    ];
+
+    const ALL_ITEMS = [];
+    for (const sec of SECTIONS) {
+      if (sec.type === 'dialogue') {
+        for (const l of sec.lines) if (l.blankId) ALL_ITEMS.push({ id: l.blankId, sectionId: sec.id, marks: l.marks });
+      } else if (sec.type === 'writing') {
+        ALL_ITEMS.push({ id: sec.idKey, sectionId: sec.id, marks: sec.marks });
+      } else {
+        for (const q of sec.questions) ALL_ITEMS.push({ id: q.id, sectionId: sec.id, marks: q.marks });
+      }
+    }
+
+    // =========================================================================
+    // State Management
+    // =========================================================================
+    function blankState() {
+      return {
+        phase: 'intro', // 'intro' | 'exam' | 'submitted'
+        studentName: '',
+        groupName: '',
+        studentPhone: '',
+        durationMinutes: TEACHER_CONFIG.examDurationMinutes,
+        remainingSeconds: TEACHER_CONFIG.examDurationMinutes * 60,
+        paused: false,
+        startedAt: null,
+        submittedAt: null,
+        timeExpired: false,
+        tabSwitches: 0,
+        sheetStatus: 'idle', // 'idle' | 'sending' | 'sent' | 'error'
+        warned5Min: false,
+        answers: {},
+        flags: {}
+      };
+    }
+
+    let state = loadState() || blankState();
+    let timerId = null;
+    let audioCtx = null;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return null;
+        const p = JSON.parse(raw);
+        if (p && p.phase) return { ...blankState(), ...p };
+      } catch (e) {}
+      return null;
+    }
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    // Tab switch tracking during exam
+    if (TEACHER_CONFIG.trackTabSwitches) {
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden && state.phase === 'exam' && !state.paused) {
+          state.tabSwitches = (state.tabSwitches || 0) + 1;
+          saveState();
+        } else if (!document.hidden && state.phase === 'exam' && state.tabSwitches > 0) {
+          toast(`تم تسجيل مغادرة صفحة الاختبار (${state.tabSwitches} مرة) — يُرسل التقرير للمعلمة.`);
+        }
+      });
+    }
+
+    // =========================================================================
+    // Utilities
+    // =========================================================================
+    function esc(s) {
+      return String(s ?? '')
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    function norm(s) {
+      return String(s ?? '')
+        .toLowerCase()
+        .replace(/[’‘`]/g, "'")
+        .replace(/[“”]/g, '"')
+        .replace(/['",.!?؛،:()]/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function countWords(s) {
+      const t = String(s ?? '').trim();
+      return t ? t.split(/\s+/).filter(Boolean).length : 0;
+    }
+
+    function fmtClock(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      const h = Math.floor(s / 3600);
+      const m = Math.floor((s % 3600) / 60);
+      const r = s % 60;
+      const p = n => String(n).padStart(2, '0');
+      return `${p(h)}:${p(m)}:${p(r)}`;
+    }
+
+    function fmtDurationAr(sec) {
+      const s = Math.max(0, Math.round(sec));
+      const h = Math.floor(s / 3600);
+      const m = Math.floor((s % 3600) / 60);
+      const r = s % 60;
+      const out = [];
+      if (h) out.push(`${h} س`);
+      if (m) out.push(`${m} د`);
+      if (r || !out.length) out.push(`${r} ث`);
+      return out.join(' و ');
+    }
+
+    function isDone(id) {
+      const v = state.answers[id];
+      return typeof v === 'number' || (typeof v === 'string' && v.trim().length > 0);
+    }
+
+    function progressStats() {
+      const done = ALL_ITEMS.filter(i => isDone(i.id)).length;
+      return { done, total: ALL_ITEMS.length };
+    }
+
+    function secStats(sec) {
+      const items = ALL_ITEMS.filter(i => i.sectionId === sec.id);
+      return { done: items.filter(i => isDone(i.id)).length, total: items.length };
+    }
+
+    function beep(freq = 760, dur = 0.25) {
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const o = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        o.frequency.value = freq;
+        g.gain.setValueAtTime(0.08, audioCtx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+        o.connect(g); g.connect(audioCtx.destination);
+        o.start(); o.stop(audioCtx.currentTime + dur);
+      } catch (e) {}
+    }
+
+    function toast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.add('hidden'), 3200);
+    }
+
+    function openModal(title, html, actions) {
+      const m = document.getElementById('modal');
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-body').innerHTML = html;
+      const act = document.getElementById('modal-actions');
+      act.innerHTML = '';
+      actions.forEach(a => {
+        const b = document.createElement('button');
+        b.className = a.cls || 'btn btn-secondary btn-sm';
+        b.textContent = a.label;
+        b.onclick = () => { m.classList.add('hidden'); if (a.onClick) a.onClick(); };
+        act.appendChild(b);
+      });
+      m.classList.remove('hidden');
+      m.onclick = e => { if (e.target === m) m.classList.add('hidden'); };
+    }
+
+    // =========================================================================
+    // Grading & Report Builder
+    // =========================================================================
+    function gradeAll() {
+      let strictScore = 0, strictMax = 0;
+      let rewriteScore = 0, rewriteMax = 0;
+      let openEstScore = 0, openMax = 0;
+      const items = [];
+      const secMap = {};
+
+      for (const sec of SECTIONS) {
+        secMap[sec.id] = { sec, score: 0, max: sec.marks, items: [] };
+        const list = sec.type === 'dialogue'
+          ? sec.lines.filter(l => l.blankId).map(l => ({ ...l, id: l.blankId, kind: 'open' }))
+          : sec.type === 'writing'
+            ? [{ id: sec.idKey, num: 1, marks: sec.marks, kind: 'writing', modelAnswer: sec.modelAnswer, explanation: sec.explanation }]
+            : sec.questions;
+
+        for (const q of list) {
+          const raw = state.answers[q.id];
+          let score = 0, userText = '', modelText = '', status = 'wrong';
+          if (q.kind === 'mcq' || sec.type === 'mcq_list') {
+            strictMax += q.marks;
+            score = raw === q.answer ? q.marks : 0;
+            strictScore += score;
+            userText = typeof raw === 'number' ? `${String.fromCharCode(97 + raw)}) ${q.options[raw]}` : '';
+            modelText = `${String.fromCharCode(97 + q.answer)}) ${q.options[q.answer]}`;
+            status = score === q.marks ? 'ok' : 'bad';
+          } else if (sec.type === 'complete') {
+            strictMax += q.marks;
+            userText = String(raw ?? '').trim();
+            modelText = q.modelAnswer;
+            score = q.accepted.some(a => norm(a) === norm(userText)) ? q.marks : 0;
+            strictScore += score;
+            status = score === q.marks ? 'ok' : 'bad';
+          } else if (sec.type === 'rewrite') {
+            rewriteMax += q.marks;
+            userText = String(raw ?? '').trim();
+            modelText = q.modelAnswer;
+            score = userText && q.accepted.some(a => norm(a) === norm(userText)) ? q.marks : 0;
+            rewriteScore += score;
+            status = score === q.marks ? 'ok' : 'warn';
+          } else if (q.kind === 'writing') {
+            openMax += q.marks;
+            userText = String(raw ?? '').trim();
+            modelText = q.modelAnswer;
+            const wc = countWords(userText);
+            score = wc >= 105 ? 5 : wc >= 85 ? 4 : wc >= 60 ? 3 : wc >= 35 ? 2 : wc >= 15 ? 1 : 0;
+            openEstScore += score;
+            status = 'warn';
+          } else {
+            openMax += q.marks;
+            userText = String(raw ?? '').trim();
+            modelText = q.modelAnswer;
+            const nt = norm(userText);
+            if (userText.length >= 2) {
+              const hits = (q.keywords || []).filter(k => nt.includes(norm(k))).length;
+              if (sec.type === 'dialogue' && q.num === 4) {
+                score = (/\d/.test(userText) || nt.includes('pound') || nt.includes('egp')) ? 1 : 0;
+              } else if (q.singleKwFull) {
+                score = hits >= 1 ? 1 : 0;
+              } else if (q.isOpinion) {
+                score = (hits >= 2 && userText.length >= 10) ? 1 : (hits >= 1 ? 0.5 : 0);
+              } else {
+                score = hits >= 2 ? 1 : (hits === 1 ? 0.5 : 0);
+              }
+            }
+            openEstScore += score;
+            status = 'warn';
+          }
+
+          const rec = {
+            id: q.id, sectionId: sec.id, secNum: sec.number, num: q.num,
+            kind: sec.type === 'mcq_list' || q.kind === 'mcq' ? 'mcq' : sec.type === 'complete' ? 'complete' : sec.type === 'rewrite' ? 'rewrite' : q.kind === 'writing' ? 'writing' : 'open',
+            prompt: q.prompt || (sec.type === 'complete' ? `${q.before} ___ (${q.bracket}) ${q.after}` : sec.type === 'dialogue' ? `Dialogue (${q.num}) - ${q.speaker}` : `Writing: ${sec.topic}`),
+            userText, modelText, score, max: q.marks, status, explanation: q.explanation
+          };
+          items.push(rec);
+          secMap[sec.id].items.push(rec);
+          secMap[sec.id].score += score;
+        }
+      }
+
+      const estimatedTotal = Math.round((strictScore + rewriteScore + openEstScore) * 10) / 10;
+      const spentSec = state.startedAt && state.submittedAt
+        ? Math.min(state.durationMinutes * 60, Math.round((state.submittedAt - state.startedAt) / 1000))
+        : (state.durationMinutes * 60 - state.remainingSeconds);
+
+      return {
+        strictScore, strictMax,
+        rewriteScore, rewriteMax,
+        openEstScore: Math.round(openEstScore * 10) / 10, openMax,
+        estimatedTotal, maxTotal: 45,
+        spentSec, timeSpent: fmtDurationAr(spentSec),
+        items, sections: Object.values(secMap)
+      };
+    }
+
+    function buildPayload(g) {
+      const objLines = g.items
+        .filter(i => i.kind === 'mcq' || i.kind === 'complete')
+        .map(i => `S${i.secNum}.${i.num}: ${i.userText || '-'} (${i.score}/${i.max})`);
+      const fmtSec = secId => g.items
+        .filter(i => i.sectionId === secId && i.kind !== 'mcq')
+        .map(i => `${i.num}) ${i.userText || '—'}`).join('\n');
+      const writing = String(state.answers['s7_q1'] || '').trim();
+      return {
+        studentName: state.studentName,
+        groupName: state.groupName,
+        studentPhone: state.studentPhone,
+        strictScore: `${g.strictScore}/${g.strictMax}`,
+        rewriteScore: `${g.rewriteScore}/${g.rewriteMax}`,
+        estimatedTotal: `${g.estimatedTotal}/${g.maxTotal}`,
+        timeSpent: g.timeSpent,
+        tabSwitches: state.tabSwitches || 0,
+        submitReason: state.timeExpired ? 'انتهاء الوقت تلقائياً' : 'تسليم يدوي',
+        objectiveSummary: objLines.join(' | '),
+        rewriteText: fmtSec('sec4'),
+        readingBText: fmtSec('sec2'),
+        storyBText: fmtSec('sec3'),
+        dialogueText: fmtSec('sec6'),
+        writingText: writing,
+        writingWordCount: countWords(writing)
+      };
+    }
+
+    function buildWhatsAppMessage(g) {
+      const p = buildPayload(g);
+      const wrongObj = g.items
+        .filter(i => (i.kind === 'mcq' || i.kind === 'complete') && i.score < i.max)
+        .map(i => `S${i.secNum}-Q${i.num}: ${i.userText || 'فاضي'}`);
+
+      const lines = [
+        `📝 *نتيجة اختبار اللغة الإنجليزية - Prep 3*`,
+        `إعداد: ${TEACHER_CONFIG.teacherName}`,
+        `━━━━━━━━━━━━━━`,
+        `👤 *الطالب:* ${p.studentName}`,
+        p.groupName ? `🏫 *المجموعة:* ${p.groupName}` : null,
+        p.studentPhone ? `📞 *الهاتف:* ${p.studentPhone}` : null,
+        `⏱ *الوقت المستغرق:* ${p.timeSpent}`,
+        `⚠️ *مغادرة الصفحة:* ${p.tabSwitches} مرة`,
+        p.submitReason === 'انتهاء الوقت تلقائياً' ? `⌛ *سبب التسليم:* انتهاء الوقت` : null,
+        `━━━━━━━━━━━━━━`,
+        `✅ *تصحيح تلقائي (اختياري + أكمل):* ${p.strictScore}`,
+        `✍️ *Rewrite (مبدئي):* ${p.rewriteScore}`,
+        `📊 *التقدير المبدئي الكلي:* ${p.estimatedTotal}`,
+        wrongObj.length ? `\n❌ *أخطاء الاختياري وأكمل:*\n${wrongObj.join('\n')}` : `\n🌟 *الاختياري وأكمل:* الدرجة النهائية!`,
+        `\n📌 *إجابات Reading B:*\n${p.readingBText}`,
+        `\n📌 *إجابات Story B:*\n${p.storyBText}`,
+        `\n📌 *إجابات Rewrite:*\n${p.rewriteText}`,
+        `\n📌 *إجابات Dialogue:*\n${p.dialogueText}`,
+        `\n📄 *التعبير (${p.writingWordCount} كلمة):*\n${p.writingText || '—'}`
+      ].filter(Boolean);
+      return lines.join('\n');
+    }
+
+    async function sendToGoogleSheet(g) {
+      const url = (TEACHER_CONFIG.googleSheetUrl || '').trim();
+      if (!url) return;
+      state.sheetStatus = 'sending';
+      updateSheetStatusDom();
+      try {
+        await fetch(url, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(buildPayload(g))
+        });
+        state.sheetStatus = 'sent';
+      } catch (e) {
+        state.sheetStatus = 'error';
+      }
+      saveState();
+      updateSheetStatusDom();
+    }
+
+    function updateSheetStatusDom() {
+      const el = document.getElementById('sheet-status-box');
+      if (!el) return;
+      if (!TEACHER_CONFIG.googleSheetUrl) { el.className = 'hidden'; return; }
+      if (state.sheetStatus === 'sending') {
+        el.className = 'alert alert-info';
+        el.textContent = 'جاري إرسال النتيجة تلقائياً إلى سجل المعلمة...';
+      } else if (state.sheetStatus === 'sent') {
+        el.className = 'alert alert-success';
+        el.textContent = 'تم إرسال نتيجتك وإجاباتك تلقائياً إلى سجل المعلمة بنجاح! (يمكنك أيضاً إرسالها على واتساب للتأكيد).';
+      } else if (state.sheetStatus === 'error') {
+        el.className = 'alert alert-warning';
+        el.textContent = 'تعذّر الإرسال التلقائي للسجل بسبب الاتصال — من فضلك اضغط زر واتساب بالأسفل لإرسال نتيجتك للمعلمة.';
+      }
+    }
+
+    // =========================================================================
+    // Timer
+    // =========================================================================
+    function startTimer() {
+      stopTimer();
+      timerId = setInterval(() => {
+        if (state.phase !== 'exam' || state.paused) return;
+        state.remainingSeconds = Math.max(0, state.remainingSeconds - 1);
+        updateTimerDom();
+        if (state.remainingSeconds === 300 && !state.warned5Min) {
+          state.warned5Min = true;
+          beep(740, 0.3);
+          toast('تنبيه: متبقي 5 دقائق فقط على نهاية الاختبار!');
+        }
+        if (state.remainingSeconds % 5 === 0) saveState();
+        if (state.remainingSeconds <= 0) {
+          stopTimer();
+          beep(520, 0.45);
+          state.timeExpired = true;
+          finishExam();
+        }
+      }, 1000);
+    }
+
+    function stopTimer() {
+      if (timerId) { clearInterval(timerId); timerId = null; }
+    }
+
+    function updateTimerDom() {
+      const clk = document.getElementById('timer-clock');
+      const box = document.getElementById('timer-box');
+      const bar = document.getElementById('timer-bar');
+      if (!clk) return;
+      clk.textContent = fmtClock(state.remainingSeconds);
+      const total = state.durationMinutes * 60;
+      const pct = total > 0 ? (state.remainingSeconds / total) * 100 : 0;
+      if (bar) {
+        bar.style.width = `${pct}%`;
+        bar.style.background = state.remainingSeconds <= 300 ? 'var(--danger)' : state.remainingSeconds <= 900 ? 'var(--warning)' : 'var(--primary)';
+      }
+      if (box) {
+        box.classList.remove('warn', 'urgent');
+        if (state.remainingSeconds <= 300) box.classList.add('urgent');
+        else if (state.remainingSeconds <= 900) box.classList.add('warn');
+      }
+    }
+
+    function updateProgressDom() {
+      const { done, total } = progressStats();
+      const c = document.getElementById('prog-count');
+      const b = document.getElementById('prog-bar');
+      if (c) c.textContent = `${done}/${total}`;
+      if (b) b.style.width = `${Math.round((done / total) * 100)}%`;
+      for (const sec of SECTIONS) {
+        const pill = document.getElementById(`pill-${sec.id}`);
+        if (!pill) continue;
+        const st = secStats(sec);
+        const cnt = pill.querySelector('.pcnt');
+        if (cnt) cnt.textContent = `${st.done}/${st.total}`;
+        pill.classList.toggle('done', st.done === st.total);
+      }
+    }
+
+    // =========================================================================
+    // Flow Actions
+    // =========================================================================
+    function startExam() {
+      const nameEl = document.getElementById('stu-name');
+      const grpEl = document.getElementById('stu-group');
+      const phEl = document.getElementById('stu-phone');
+      const nm = nameEl.value.trim();
+      if (nm.length < 3) {
+        nameEl.classList.add('input-error');
+        nameEl.focus();
+        toast('من فضلك اكتب اسمك الثلاثي قبل بدء الاختبار.');
+        return;
+      }
+      nameEl.classList.remove('input-error');
+      state = {
+        ...blankState(),
+        phase: 'exam',
+        studentName: nm,
+        groupName: grpEl.value.trim(),
+        studentPhone: phEl.value.trim(),
+        durationMinutes: TEACHER_CONFIG.examDurationMinutes,
+        remainingSeconds: TEACHER_CONFIG.examDurationMinutes * 60,
+        startedAt: Date.now()
+      };
+      saveState();
+      render();
+      startTimer();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function confirmSubmit() {
+      const { done, total } = progressStats();
+      const miss = total - done;
+      const html = miss > 0
+        ? `<p>أجبت على <strong>${done} من ${total}</strong> سؤالاً. هناك <strong style="color:var(--warning)">${miss} سؤال لم تجب عليه</strong>.</p><p>هل تريد تسليم الاختبار الآن وإرسال النتيجة؟</p>`
+        : `<p>أحسنت! أجبت على جميع الأسئلة (<strong>${total}/${total}</strong>).</p><p>هل أنت متأكد من تسليم الاختبار الآن؟</p>`;
+      openModal('تأكيد تسليم الاختبار', html, [
+        { label: 'مراجعة الإجابات', cls: 'btn btn-secondary btn-sm' },
+        { label: 'تسليم نهائي', cls: 'btn btn-primary btn-sm', onClick: finishExam }
+      ]);
+    }
+
+    function finishExam() {
+      stopTimer();
+      state.phase = 'submitted';
+      state.submittedAt = Date.now();
+      state.paused = false;
+      saveState();
+      const g = gradeAll();
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      sendToGoogleSheet(g);
+    }
+
+    // =========================================================================
+    // Render Views
+    // =========================================================================
+    function render() {
+      const app = document.getElementById('app');
+      if (state.phase === 'intro') {
+        app.innerHTML = renderIntro();
+        bindIntro();
+      } else if (state.phase === 'exam') {
+        app.innerHTML = renderExam();
+        bindExam();
+        updateTimerDom();
+        updateProgressDom();
+      } else {
+        app.innerHTML = renderSubmitted();
+        bindSubmitted();
+        updateSheetStatusDom();
+      }
+    }
+
+    function renderIntro() {
+      return `
+        <div class="card hero">
+          <div class="hero-top">
+            <span class="hero-badge ltr">${esc(TEACHER_CONFIG.examGrade)} · ${esc(TEACHER_CONFIG.examTitle)}</span>
+            <span class="hero-badge ltr">${esc(TEACHER_CONFIG.examSubject)}</span>
+          </div>
+          <h1>اختبار اللغة الإنجليزية الإلكتروني</h1>
+          <p>إعداد: <strong>${esc(TEACHER_CONFIG.teacherName)}</strong> (<span class="ltr" style="display:inline-block">${esc(TEACHER_CONFIG.teacherPhoneDisplay)}</span>)</p>
+          <div class="stats-grid">
+            <div class="stat-box"><div class="stat-val tabular">7</div><div class="stat-lbl">أقسام</div></div>
+            <div class="stat-box"><div class="stat-val tabular">41</div><div class="stat-lbl">سؤال وفراغ</div></div>
+            <div class="stat-box"><div class="stat-val tabular">45</div><div class="stat-lbl">الدرجة الكلية</div></div>
+            <div class="stat-box"><div class="stat-val tabular">${TEACHER_CONFIG.examDurationMinutes} د</div><div class="stat-lbl">الوقت المحدد</div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 style="font-size:17px;font-weight:800;margin-bottom:12px;">بيانات الطالب قبل البدء</h2>
+          <div class="field">
+            <label for="stu-name"><span class="req">*</span> اسم الطالب الثلاثي</label>
+            <input id="stu-name" class="input" type="text" placeholder="مثال: أحمد محمد حسن" value="${esc(state.studentName)}" />
+          </div>
+          <div class="field-grid">
+            <div class="field">
+              <label for="stu-group">المجموعة / الفصل <span class="opt">(اختياري)</span></label>
+              <input id="stu-group" class="input" type="text" placeholder="مثال: مجموعة السبت 5 م" value="${esc(state.groupName)}" />
+            </div>
+            <div class="field">
+              <label for="stu-phone">رقم الهاتف <span class="opt">(اختياري)</span></label>
+              <input id="stu-phone" class="input ltr" type="tel" placeholder="01xxxxxxxxx" value="${esc(state.studentPhone)}" />
+            </div>
+          </div>
+
+          <div class="alert alert-info" style="margin-top:6px;">
+            <strong>تعليمات مهمة:</strong><br/>
+            • يبدأ العد التنازلي فور الضغط على «ابدأ الاختبار» (${TEACHER_CONFIG.examDurationMinutes} دقيقة) ويُسلّم تلقائياً عند انتهاء الوقت.<br/>
+            • تُحفظ إجاباتك تلقائياً على جهازك لو انقطع الإنترنت أو أُغلق المتصفح.<br/>
+            ${TEACHER_CONFIG.trackTabSwitches ? '• تجنّب الخروج من صفحة الاختبار أثناء الحل لأن النظام يسجّل عدد مرات المغادرة.' : ''}
+            <br/>• بعد الانتهاء اضغط زر <strong>إرسال النتيجة عبر واتساب</strong> لإرسال إجاباتك ودرجتك مباشرةً إلى ${esc(TEACHER_CONFIG.teacherName)}.
+          </div>
+
+          <button id="btn-start" class="btn btn-primary btn-block btn-lg">ابدأ الاختبار الآن</button>
+        </div>
+
+        <div class="card">
+          <h3 style="font-size:14px;font-weight:800;color:var(--muted);margin-bottom:6px;">توزيع الدرجات</h3>
+          ${SECTIONS.map(s => `
+            <div class="sec-list-item">
+              <span><strong>${s.number}.</strong> ${esc(s.titleAr)}</span>
+              <span class="badge badge-primary tabular">${s.marks} Marks</span>
+            </div>
+          `).join('')}
+        </div>
+
+        <p class="footer-note">With My Best Wishes — ${esc(TEACHER_CONFIG.teacherName)} (${esc(TEACHER_CONFIG.teacherPhoneDisplay)})</p>
+      `;
+    }
+
+    function bindIntro() {
+      document.getElementById('btn-start').onclick = startExam;
+    }
+
+    function renderExam() {
+      return `
+        <div class="sticky-bar no-print">
+          <div class="sticky-inner">
+            <div class="sticky-top">
+              <div class="student-tag">
+                <span class="badge badge-primary ltr">Prep 3</span>
+                <span class="name">${esc(state.studentName)}</span>
+              </div>
+              <div class="timer-actions">
+                <div id="timer-box" class="timer-box ltr tabular">
+                  <span>⏱</span><span id="timer-clock">${fmtClock(state.remainingSeconds)}</span>
+                </div>
+                ${TEACHER_CONFIG.allowPause ? `<button id="btn-pause" class="btn btn-secondary btn-sm">${state.paused ? 'استئناف' : 'إيقاف'}</button>` : ''}
+                <button id="btn-submit-top" class="btn btn-primary btn-sm">تسليم</button>
+              </div>
+            </div>
+            <div class="bars-row">
+              <div class="bar-item">
+                <span>تم: <strong id="prog-count" class="tabular" style="color:var(--text)">0/${ALL_ITEMS.length}</strong></span>
+                <div class="bar-track"><div id="prog-bar" class="bar-fill" style="width:0%;background:var(--success)"></div></div>
+              </div>
+              <div class="bar-item">
+                <span>الوقت</span>
+                <div class="bar-track"><div id="timer-bar" class="bar-fill" style="width:100%;background:var(--primary)"></div></div>
+              </div>
+            </div>
+            <div class="nav-strip">
+              ${SECTIONS.map(s => `
+                <button type="button" id="pill-${s.id}" data-jump="${s.id}" class="nav-pill">
+                  <span>${s.number}. ${esc(s.titleAr)}</span>
+                  <span class="pcnt tabular" style="opacity:0.75">0/0</span>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+
+        <div id="exam-body" style="${state.paused ? 'opacity:0.35;pointer-events:none;' : ''}">
+          ${SECTIONS.map(renderSection).join('')}
+        </div>
+
+        <div class="card no-print" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
+          <div style="font-size:13.5px;color:var(--muted);">تأكد من مراجعة جميع الأسئلة قبل الضغط على التسليم النهائي.</div>
+          <button id="btn-submit-bottom" class="btn btn-primary btn-lg">إنهاء وتسليم الاختبار</button>
+        </div>
+      `;
+    }
+
+    function flagHtml(id) {
+      const f = !!state.flags[id];
+      return `<button type="button" class="flag-btn ${f ? 'flagged' : ''}" data-flag="${id}" dir="rtl">${f ? '★ مراجعة' : '☆ راجع'}</button>`;
+    }
+
+    function renderMcq(q) {
+      const sel = state.answers[q.id];
+      return `
+        <div class="q-card ltr">
+          <div class="q-head">
+            <div class="q-text"><span class="q-num">${q.num}.</span> ${esc(q.prompt)}</div>
+            ${flagHtml(q.id)}
+          </div>
+          <div class="options-grid">
+            ${q.options.map((opt, idx) => {
+              const ltr = String.fromCharCode(97 + idx);
+              return `
+                <button type="button" class="opt-btn ${sel === idx ? 'selected' : ''}" data-mcq="${q.id}" data-opt="${idx}">
+                  <span class="opt-letter">${ltr}</span>
+                  <span>${esc(opt)}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderOpen(q) {
+      const v = state.answers[q.id] || '';
+      return `
+        <div class="q-card ltr">
+          <div class="q-head">
+            <div class="q-text"><span class="q-num">${q.num}.</span> ${esc(q.prompt)}</div>
+            ${flagHtml(q.id)}
+          </div>
+          <textarea class="textarea ltr" data-txt="${q.id}" rows="2" placeholder="Write your answer in English...">${esc(v)}</textarea>
+        </div>
+      `;
+    }
+
+    function renderSection(sec) {
+      let body = '';
+      if (sec.type === 'mcq_list') {
+        body = sec.questions.map(renderMcq).join('');
+      } else if (sec.type === 'reading' || sec.type === 'story') {
+        const partA = sec.questions.filter(q => q.part === 'A');
+        const partB = sec.questions.filter(q => q.part === 'B');
+        body = `
+          ${sec.passage ? `<div class="passage-box ltr">${sec.passage.map(p => `<p>${esc(p)}</p>`).join('')}</div>` : ''}
+          <div class="part-title ltr">${esc(sec.partATitle)}</div>
+          ${partA.map(renderMcq).join('')}
+          <div class="part-title ltr">${esc(sec.partBTitle)}</div>
+          ${partB.map(renderOpen).join('')}
+        `;
+      } else if (sec.type === 'rewrite') {
+        body = sec.questions.map(q => `
+          <div class="q-card ltr">
+            <div class="q-head">
+              <div class="q-text"><span class="q-num">${q.num}.</span> ${esc(q.prompt)} <span class="hint-pill">(${esc(q.hint)})</span></div>
+              ${flagHtml(q.id)}
+            </div>
+            <input class="input ltr" type="text" data-txt="${q.id}" value="${esc(state.answers[q.id] || '')}" placeholder="Rewrite the complete sentence..." />
+          </div>
+        `).join('');
+      } else if (sec.type === 'complete') {
+        body = sec.questions.map(q => `
+          <div class="q-card ltr" style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+            <div class="complete-row">
+              <span class="q-num">${q.num}.</span>
+              <span>${esc(q.before)}</span>
+              <input class="input inline-input ltr" type="text" data-txt="${q.id}" value="${esc(state.answers[q.id] || '')}" placeholder="answer" />
+              <span class="bracket-pill">(${esc(q.bracket)})</span>
+              <span>${esc(q.after)}</span>
+            </div>
+            ${flagHtml(q.id)}
+          </div>
+        `).join('');
+      } else if (sec.type === 'dialogue') {
+        body = `
+          <p class="ltr" style="font-style:italic;color:var(--muted);font-size:13.5px;margin-bottom:10px;">${esc(sec.context)}</p>
+          <div class="dialogue-box ltr">
+            ${sec.lines.map(l => {
+              const cls = l.speaker === 'Salesman' ? 'spk-sales' : 'spk-ahmed';
+              if (l.blankId) {
+                return `
+                  <div class="dlg-row">
+                    <span class="speaker ${cls}">${esc(l.speaker)}</span>
+                    <div class="dlg-fill">
+                      ${l.prefix ? `<span style="font-weight:600;font-size:14px;">${esc(l.prefix)}</span>` : ''}
+                      <span class="q-num" style="margin:0;">(${l.num})</span>
+                      <input class="input ltr" style="flex:1;min-width:170px;padding:7px 10px;" type="text" data-txt="${l.blankId}" value="${esc(state.answers[l.blankId] || '')}" placeholder="${esc(l.placeholder)}" />
+                      ${flagHtml(l.blankId)}
+                    </div>
+                  </div>
+                `;
+              }
+              return `
+                <div class="dlg-row">
+                  <span class="speaker ${cls}">${esc(l.speaker)}</span>
+                  <div style="font-size:14px;font-weight:500;">${esc(l.text)}</div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `;
+      } else if (sec.type === 'writing') {
+        const val = state.answers[sec.idKey] || '';
+        const wc = countWords(val);
+        const pct = Math.min(100, Math.round((wc / sec.targetWords) * 100));
+        body = `
+          <div class="topic-box"><span class="topic-pill ltr">${esc(sec.topic)}</span></div>
+          <div class="wc-row">
+            <span>عدد الكلمات: <strong id="wc-badge" class="badge ${wc >= sec.targetWords ? 'badge-success' : 'badge-warning'} tabular">${wc} / ${sec.targetWords}</strong></span>
+            ${flagHtml(sec.idKey)}
+          </div>
+          <div class="bar-track" style="margin-bottom:10px;height:7px;">
+            <div id="wc-bar" class="bar-fill" style="width:${pct}%;background:${wc >= sec.targetWords ? 'var(--success)' : 'var(--warning)'};"></div>
+          </div>
+          <textarea id="writing-box" class="textarea ltr" data-txt="${sec.idKey}" rows="10" placeholder="Write your paragraph about Technology here (at least 110 words)...">${esc(val)}</textarea>
+          <p style="font-size:12.5px;color:var(--subtle);margin-top:6px;">نصيحة: ابدأ بمقدمة واضحة، ثم اعرض المميزات والعيوب بأمثلة، واختم بنصيحة متوازنة.</p>
+        `;
+      }
+
+      return `
+        <section id="${sec.id}" class="card" style="scroll-margin-top:145px;">
+          <div class="sec-head">
+            <h2 class="sec-title ltr"><span class="sec-num">${sec.number}.</span> ${esc(sec.title)}</h2>
+            <span class="badge badge-success tabular">${sec.marks} Marks</span>
+          </div>
+          ${body}
+        </section>
+      `;
+    }
+
+    function bindExam() {
+      document.querySelectorAll('[data-mcq]').forEach(btn => {
+        btn.onclick = () => {
+          const id = btn.dataset.mcq;
+          const idx = Number(btn.dataset.opt);
+          state.answers[id] = idx;
+          document.querySelectorAll(`[data-mcq="${id}"]`).forEach(b => {
+            b.classList.toggle('selected', Number(b.dataset.opt) === idx);
+          });
+          updateProgressDom();
+          saveState();
+        };
+      });
+
+      document.querySelectorAll('[data-txt]').forEach(inp => {
+        inp.addEventListener('input', () => {
+          const id = inp.dataset.txt;
+          state.answers[id] = inp.value;
+          if (inp.id === 'writing-box') {
+            const wc = countWords(inp.value);
+            const target = 110;
+            const bdg = document.getElementById('wc-badge');
+            const bar = document.getElementById('wc-bar');
+            if (bdg) {
+              bdg.textContent = `${wc} / ${target}`;
+              bdg.className = `badge tabular ${wc >= target ? 'badge-success' : 'badge-warning'}`;
+            }
+            if (bar) {
+              bar.style.width = `${Math.min(100, Math.round((wc / target) * 100))}%`;
+              bar.style.background = wc >= target ? 'var(--success)' : 'var(--warning)';
+            }
+          }
+          updateProgressDom();
+          saveState();
+        });
+      });
+
+      document.querySelectorAll('[data-flag]').forEach(btn => {
+        btn.onclick = () => {
+          const id = btn.dataset.flag;
+          state.flags[id] = !state.flags[id];
+          btn.classList.toggle('flagged', state.flags[id]);
+          btn.textContent = state.flags[id] ? '★ مراجعة' : '☆ راجع';
+          saveState();
+        };
+      });
+
+      document.querySelectorAll('[data-jump]').forEach(p => {
+        p.onclick = () => {
+          const el = document.getElementById(p.dataset.jump);
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        };
+      });
+
+      const pauseBtn = document.getElementById('btn-pause');
+      if (pauseBtn) {
+        pauseBtn.onclick = () => {
+          state.paused = !state.paused;
+          saveState();
+          render();
+        };
+      }
+
+      document.getElementById('btn-submit-top').onclick = confirmSubmit;
+      document.getElementById('btn-submit-bottom').onclick = confirmSubmit;
+    }
+
+    function renderSubmitted() {
+      const g = gradeAll();
+      const waMsg = buildWhatsAppMessage(g);
+      const waUrl = `https://wa.me/${TEACHER_CONFIG.whatsappNumber}?text=${encodeURIComponent(waMsg)}`;
+      const modelHtml = TEACHER_CONFIG.showModelAnswersAfterSubmit
+        ? `
+          <div class="card">
+            <h2 style="font-size:16px;font-weight:800;margin-bottom:12px;">مراجعة الإجابات النموذجية</h2>
+            ${g.items.map(it => `
+              <div class="review-card ${it.status === 'ok' ? 'review-ok' : it.status === 'warn' ? 'review-warn' : 'review-bad'}">
+                <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start;">
+                  <div class="ltr" style="font-weight:700;font-size:13.5px;">S${it.secNum}.${it.num} — ${esc(it.prompt)}</div>
+                  <span class="badge ${it.status === 'ok' ? 'badge-success' : it.status === 'warn' ? 'badge-warning' : 'badge-danger'} tabular">${it.score}/${it.max}</span>
+                </div>
+                <div class="ans-box ltr"><strong>Your Answer:</strong> ${esc(it.userText || '—')}</div>
+                <div class="ans-box ltr"><strong style="color:var(--success)">Model Answer:</strong> ${esc(it.modelText)}</div>
+                ${it.explanation ? `<p style="font-size:12.5px;color:var(--muted);margin-top:6px;"><strong>الشرح:</strong> ${esc(it.explanation)}</p>` : ''}
+              </div>
+            `).join('')}
+          </div>
+        `
+        : `
+          <div class="alert alert-info">
+            تم إخفاء الإجابات النموذجية لحين انتهاء جميع الطلاب ومراجعة المعلمة للإجابات المقالية.
+          </div>
+        `;
+
+      return `
+        <div class="card">
+          <div style="text-align:center;margin-bottom:14px;">
+            <span class="badge badge-success" style="font-size:13px;padding:6px 14px;">✓ تم تسليم الاختبار بنجاح</span>
+            <h1 style="font-size:21px;font-weight:800;margin-top:10px;">شكراً لك يا ${esc(state.studentName)}</h1>
+            <p style="font-size:13.5px;color:var(--muted);margin-top:4px;">
+              ${state.groupName ? `المجموعة: <strong>${esc(state.groupName)}</strong> · ` : ''}
+              الوقت المستغرق: <strong>${g.timeSpent}</strong>
+              ${TEACHER_CONFIG.trackTabSwitches ? ` · مغادرة الصفحة: <strong>${state.tabSwitches || 0}</strong> مرة` : ''}
+            </p>
+          </div>
+
+          <div id="sheet-status-box" class="hidden"></div>
+
+          ${state.timeExpired ? `<div class="alert alert-warning">انتهى الوقت المحدد وتم تسليم إجاباتك تلقائياً.</div>` : ''}
+
+          <div class="score-summary">
+            <div class="score-tile">
+              <div class="big tabular">${g.strictScore}/${g.strictMax}</div>
+              <div class="lbl">تصحيح تلقائي دقيق (اختياري + أكمل)</div>
+            </div>
+            <div class="score-tile">
+              <div class="big tabular" style="color:var(--warning)">${g.rewriteScore}/${g.rewriteMax}</div>
+              <div class="lbl">Rewrite (مبدئي — يُراجع)</div>
+            </div>
+            <div class="score-tile">
+              <div class="big tabular" style="color:var(--success)">${g.openMax} درجة</div>
+              <div class="lbl">مقالي وحوار وتعبير (تنتظر تصحيح المعلمة)</div>
+            </div>
+          </div>
+
+          <div class="alert alert-warning" style="margin-bottom:14px;">
+            <strong>خطوة أخيرة مهمة:</strong> اضغط الزر الأخضر بالأسفل لإرسال نتيجتك وكل إجاباتك مباشرةً إلى <strong>${esc(TEACHER_CONFIG.teacherName)}</strong> على واتساب (<span class="ltr" style="display:inline-block">${esc(TEACHER_CONFIG.teacherPhoneDisplay)}</span>).
+          </div>
+
+          <a href="${waUrl}" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block btn-lg">
+            📲 إرسال النتيجة والإجابات عبر واتساب
+          </a>
+
+          <div class="actions-row no-print">
+            <button id="btn-copy-wa" class="btn btn-secondary" style="flex:1;">نسخ التقرير بالكامل</button>
+            <button id="btn-print" class="btn btn-secondary">طباعة / PDF</button>
+            ${TEACHER_CONFIG.allowRetake ? `<button id="btn-retake" class="btn btn-danger">إعادة الاختبار</button>` : ''}
+          </div>
+
+          <details style="margin-top:14px;">
+            <summary style="cursor:pointer;font-size:13px;font-weight:700;color:var(--primary);">معاينة التقرير الذي سيُرسل للمعلمة</summary>
+            <pre class="report-pre" dir="rtl">${esc(waMsg)}</pre>
+          </details>
+        </div>
+
+        ${modelHtml}
+
+        <p class="footer-note">With My Best Wishes — ${esc(TEACHER_CONFIG.teacherName)} (${esc(TEACHER_CONFIG.teacherPhoneDisplay)})</p>
+      `;
+    }
+
+    function bindSubmitted() {
+      const g = gradeAll();
+      const waMsg = buildWhatsAppMessage(g);
+      document.getElementById('btn-copy-wa').onclick = () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(waMsg).then(
+            () => toast('تم نسخ التقرير بالكامل! الصقه في واتساب وأرسله للمعلمة.'),
+            () => toast('تعذّر النسخ التلقائي — استخدم زر واتساب مباشرة.')
+          );
+        } else {
+          toast('تعذّر النسخ التلقائي — استخدم زر واتساب مباشرة.');
+        }
+      };
+      document.getElementById('btn-print').onclick = () => window.print();
+      const retake = document.getElementById('btn-retake');
+      if (retake) {
+        retake.onclick = () => {
+          localStorage.removeItem(STORAGE_KEY);
+          state = blankState();
+          render();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+      }
+    }
+
+    // Start
+    render();
+    if (state.phase === 'exam') startTimer();
+  </script>
+</body>
+</html>
